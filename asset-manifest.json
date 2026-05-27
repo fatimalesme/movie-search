@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/movie-search/static/css/main.eaa3a97f.css",
+    "main.js": "/movie-search/static/js/main.7c6e231d.js",
+    "static/js/453.34c70551.chunk.js": "/movie-search/static/js/453.34c70551.chunk.js",
+    "index.html": "/movie-search/index.html",
+    "main.eaa3a97f.css.map": "/movie-search/static/css/main.eaa3a97f.css.map",
+    "main.7c6e231d.js.map": "/movie-search/static/js/main.7c6e231d.js.map",
+    "453.34c70551.chunk.js.map": "/movie-search/static/js/453.34c70551.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eaa3a97f.css",
+    "static/js/main.7c6e231d.js"
+  ]
+}
